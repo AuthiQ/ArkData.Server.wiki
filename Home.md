@@ -5,7 +5,7 @@ This application can be used to remotely access the ARK dedicated server data ov
 
 ## Documentation
 
-- Endpoints
-- Authentication
+- [Endpoints](https://github.com/AuthiQ/ArkData.Server/wiki/Endpoints)
+- [Authentication](https://github.com/AuthiQ/ArkData.Server/wiki/Authentication)
 
  
