@@ -3,7 +3,7 @@
 You can choose to use no authentication by selecting anonymous or by using the simple build-in X-Auth authentication system. You have to exchange a username and a signature for an access token.
 
 ### Get token
-You can get an access token through a username and it's signature. The signature consist out of an HMAC SHA-256 hash of the username that was signed with the password and encoded in base-64.
+You can get an access token through a username and it's signature. The signature consists out of an HMAC SHA-256 hash of the username that was signed with the password and encoded in base-64.
 
 **Request**
 ```
