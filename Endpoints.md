@@ -152,3 +152,34 @@ Server: Microsoft-HTTPAPI/2.0
       Name: "Clan MacKenzie"
 }
 ```
+
+## Online Players
+Get all simple profiles for the players that are online.
+
+Endpoint: `/Online`
+
+### Request example
+**Request**
+```
+GET /Online
+Authorization: Bearer b156070548054806a3c8095eb83a8ddbb9f0b725bc9b42548b76b4fd448c7f8a
+```
+**Response Headers**
+```
+Content-Length: 128 
+Content-Type: application/json 
+Server: Microsoft-HTTPAPI/2.0
+```
+**Response Data**
+```
+[
+    {
+        Id: 349808165
+           CharacterName: "Robbyp"
+           SteamName: "thefirekiller"
+           AvatarUrl: "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/fe/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb.jpg"
+           Level: 34
+           Online: true
+    }
+]
+```
