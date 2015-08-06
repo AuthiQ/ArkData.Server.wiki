@@ -20,7 +20,7 @@ POST /Authenticate
 ```
 
 ### Authorizing a request
-All requests need to be authorized with the bearer token you just generated on the /Authenticate endpoint. To authorize a request you simply the `Authorization` header with the bearer token to the request.
+All requests need to be authorized with the bearer token you just generated on the `/Authenticate` endpoint. To authorize a request you simply the `Authorization` header with the bearer token to the request.
 
 **Authorization header**
 ```
