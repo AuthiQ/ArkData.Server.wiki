@@ -24,5 +24,5 @@ All requests need to be authorized with the bearer token you just generated on t
 
 **Authorization header**
 ```
-Authorization: Bearer [Token]
+Authorization: Bearer b156070548054806a3c8095eb83a8ddbb9f0b725bc9b42548b76b4fd448c7f8a
 ```
