@@ -39,7 +39,7 @@ Server: Microsoft-HTTPAPI/2.0
 ## Player
 Used to get a full player profile by the player's id.
 
-Endpoint: `/Player?id=[long]`
+Endpoint: `/Player/[long]`
 
 **Parameter id:**
 The user's profile id.
@@ -86,7 +86,7 @@ Server: Microsoft-HTTPAPI/2.0
 ## Tribe
 Used to get the full tribe information for a tribe by it's id.
 
-Endpoint: `/Tribe?id=[int]`
+Endpoint: `/Tribe/[int]`
 
 **Parameter id:**
 Used to get the full tribe profile.
