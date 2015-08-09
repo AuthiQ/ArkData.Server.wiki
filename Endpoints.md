@@ -9,7 +9,7 @@ Endpoint: `/Search?type=[Player|Tribe]&q=[String]`
 The search type can be set to player or tribe.
 
 **Parameter q:**
-The string to search for. It searches within steamnames and characternames.
+The string to search for.
 
 
 ### Request example
